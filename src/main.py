@@ -1,1 +1,5 @@
-print('this is the ui feature')
+<<<<<<< HEAD
+print('UI VERSION')
+=======
+print('DATA VERSION')
+>>>>>>> feature/data
